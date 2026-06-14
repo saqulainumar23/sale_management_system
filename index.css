@@ -1,0 +1,288 @@
+/*univirsal */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box ;
+}
+body{
+    overflow-x: hidden;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+header{
+    background-color:white;
+    padding: 20px 0;
+}
+.container{
+    max-width:1170px;
+    margin: 0  auto;
+    width: 100%;
+    padding: 0 15px;
+}
+section img{
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}
+img{
+    max-width: 100%;
+}
+/* logo */
+.logo{
+    width: 110px;
+    display:block;
+}
+.logo img{
+    display: block;
+}
+/* navbar */
+.nav{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.nav-link{
+    display:flex;
+    flex-wrap: wrap;
+}
+.nav-link li{
+    margin: 0 20px 0 0;
+}
+.nav-link li a{
+    display: block;
+    font-weight: 500;
+    font-size: 20px;
+    text-transform: capitalize;
+    color: black;
+}
+.nav-link li a:hover{
+    color: brown;
+    border-bottom: 1px solid red;
+}
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+
+/* button */
+.cmn-btn{
+    display: inline-block;
+    padding: 10px 20px;
+     background-color:#001F51;
+     color: white;
+     text-transform: uppercase;
+     font-size: 25px;
+    font-weight: 500;
+    border: 1px solid #333;
+}
+.cmn-btn:hover{
+    background-color: rgb(133, 77, 77);
+}
+/* nav bar end */
+/* common jo sb pr apply hoga  */
+.cmn-gap{
+    padding: 100px 0;
+}
+
+h1,.heading-1 {
+    font-size: 100px;
+    font-weight: 200;
+    line-height: 1.2;
+    /* line-height 1.1/1.2 */
+    margin: 0 0 35px 0;
+    color: #001F51;
+    text-transform: capitalize;
+}
+h2,.heading-2 {
+    font-size: 50px;
+    font-weight: 200;
+    line-height: 1.2;
+    /* line-height 1.1/1.2 */
+    margin: 0 0 35px 0;
+    color: #001F51;
+    text-transform: capitalize;
+}
+
+h3,.heading-3 {
+    font-size: 40px;
+    font-weight: 200;
+    line-height: 1.2;
+    /* line-height 1.1/1.2 */
+    margin: 0 0 35px 0;
+    color: #001F51;
+    text-transform: capitalize;
+}
+
+h4,.heading-4 {
+    font-size: 35px;
+    font-weight: 200;
+    line-height: 1.2;
+    /* line-height 1.1/1.2 */
+    margin: 0 0 35px 0;
+    color: #001F51;
+    text-transform: capitalize;
+}
+
+h5,.heading-5 {
+    font-size: 30px;
+    font-weight: 200;
+    line-height: 1.2;
+    /* line-height 1.1/1.2 */
+    margin: 0 0 35px 0;
+    color: #001F51;
+    text-transform: capitalize;
+}
+
+h6,.heading-6 {
+    font-size: 20px;
+    font-weight: 200;
+    line-height: 1.2;
+    /* line-height 1.1/1.2 */
+    margin: 0 0 35px 0;
+    color: #001F51;
+    text-transform: capitalize;
+}
+
+p {
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 1.2;
+    /* line-height 1.1/1.2 */
+    margin: 0 0 35px 0;
+    color: #001F51;
+    text-transform: capitalize;
+}
+
+.p{
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 1.2;
+    color:#001F51 ;
+    text-transform: capitalize;
+}
+span{
+    color:#D00000 ;
+    font-weight: 600;
+    font-style: italic;
+}
+/* banner start */
+.banner-child{
+    width: 60%;
+}
+.banner{
+    background: url(../image/mask\ 1.png);
+    min-height: calc(100vh - 135px);
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+}
+/* banner end */
+
+/* about start */
+.left figure img{
+    border-radius: 20px;
+
+}
+.abt-btn{
+    background-color: #001F51;
+}
+.about-child{
+    display: flex;
+    flex-wrap: wrap;
+   margin: 0 -15px;
+}
+.left,.right{
+    width:50%; 
+    padding:  0 15px;
+}
+.right{
+    align-items: center;
+}
+
+/* about end */
+/* card section start */
+
+.card-child{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+     
+
+}
+.cmn-card{
+    width: calc(33.33% - 30px);
+    background-color:#FFFF;
+    padding: 15px 15px 40px 15px;
+    border-radius: 20px;
+
+}
+.card{
+    background-color: #F3F3F3;
+}
+.card-img img{
+    margin: 0 0 22px 0;
+    border-radius: 20px;
+}
+.card-upper,.card-lower{
+    text-align: center;
+}
+/* footer */
+.footer{
+    background-color: #001F51;
+   background-image: url(../image/mask4.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    align-items: justify;
+}
+.footer-child{
+    text-align: center;
+}
+.copy{
+    color: white;
+}
+.copy a{
+    color: wheat;
+}
+.hamburgur{
+    display: none;
+}
+@media(min-width:320px) and (max-width:575px){
+    .nav-link{
+        display: none;
+    }
+    .hamburgur{
+        display: block;
+    }
+    .cmn-btn{
+        padding: 10px;
+        font-size: 10px;
+    }
+    .logo{
+        width: 80px;
+    }
+    h1{
+        font-size: 30px;
+    }
+    p{
+        font-size: 10px;
+    }
+    .banner{
+        height: 500px;
+        background-size: 100% 100%;
+    }
+    .left,.right{
+     width: 100%;
+    }
+    .h2{
+        font-size: 50px;
+    }
+    .cmn-gap{
+        padding: 40px 0 ;
+    }
+    .cmn-card{
+        width: 100%;
+    }
+}
